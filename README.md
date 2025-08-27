@@ -1,0 +1,2 @@
+# AIDA
+Coding from scratch!
